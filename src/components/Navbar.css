@@ -1,0 +1,65 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2b4ad5;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 60px;
+  padding: 2.5rem 2rem;
+  transition: top 0.3s ease, background-color 0.3s ease;
+}
+
+.navbar.hide {
+  top: -70px; /* altura + pequeno extra para sumir totalmente */
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Menu desktop */
+.menu {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    background-color: #333;
+    position: absolute;
+    top: 60px; /* mesma altura do navbar */
+    right: 20px;
+    padding: 1rem;
+    border-radius: 8px;
+    width: 150px;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
